@@ -1,33 +1,27 @@
 {
   "pskreporter_debug": {
-    "10m": "<?xml version=\"1.0\"?>\n<receptionReports >\n  <lastSequenceNumber value=\"75986404196\"/>\n  <maxFlowStartSeconds value=\"1797375222\"/>\n  <receptionReport receiverCallsign=\"K5RAV\" receiverLocator=\"EL16CE\" senderCallsign=\"KR4EBE\" senderLocator=\"EL98qe80\" frequency=\"28076009\" flowStartSeconds=\"1797375209\" mode=\"FT8\" senderDXCC=\"United States\" senderDXCCCode=\"K\" senderDXCCLocator=\"EM47\" sNR=\"-10\" />\n  <receptionReport receiverCallsign=\"K7VF\" receiverLocator=\"EM22HN\" senderCallsign=\"NP3DM\" senderLocator=\"FK68WD\" frequency=\"28075633\" flowStartSeconds=\"1797375209\" mode=\"FT8\" senderDXCC=\"Puerto Rico\" senderDXCCCode=\"KP4\" senderDXCCLocator=\"FK68\" senderLotwUpload=\"2026-11-24\" senderEqslAuthGuar=\"A\" sNR=\"-24\" />\n  <receptionReport receiverCallsign=\"WA1GPO\" receiverLocator=\"FN41rn29cw\" senderCallsign=\"KF0GHJ\" senderLocator=\"EM48UM\" frequency=\"28075391\" flowStartSeconds=\"1797375208\" mode=\"FT8\" senderDXCC=\"United States\" senderDXCCCode=\"K\" senderDXCCLocator=\"EM47\" sNR=\"-8\" />\n  <receptionReport receiverCallsign=\"AI4FR\" receiverLocator=\"EL88TJ\" senderCallsign=\"KF9UG\" senderLocator=\"EN71lh\" frequency=\"28074659\" flowStartSeconds=\"1797375207\" mode=\"FT8\" senderDXCC=\"United States\" senderDXCCCode=\"K\" senderDXCCLocator=\"EM47\" senderLotwUpload=\"2026-12-13\" senderEqslAuthGuar=\"A\" sNR=\"-13\" />\n  <receptionReport receiverCallsign=\"WA5VAH\" receiverLocator=\"DN13SO\" senderCallsign=\"PY1EU\" senderLocator=\"GG87HD\" frequency=\"28075468\" flowStartSeconds=\"1797375206\" mode=\"FT8\" senderDXCC=\"Brazil\" senderDXCCCode=",
-    "6m": "<?xml version=\"1.0\"?>\n<receptionReports >\n  <lastSequenceNumber value=\"75986414329\"/>\n  <maxFlowStartSeconds value=\"1797375241\"/>\n  <receptionReport receiverCallsign=\"KA1W\" receiverLocator=\"FN31KI\" senderCallsign=\"W5ZG\" senderLocator=\"EM20LL\" frequency=\"50313914\" flowStartSeconds=\"1797375239\" mode=\"FT8\" senderDXCC=\"United States\" senderDXCCCode=\"K\" senderDXCCLocator=\"EM47\" senderLotwUpload=\"2026-12-02\" sNR=\"-17\" />\n  <receptionReport receiverCallsign=\"WB8ART\" receiverLocator=\"EM79VP\" senderCallsign=\"WA5ZKO\" senderLocator=\"EL09pt22\" frequency=\"50313379\" flowStartSeconds=\"1797375225\" mode=\"FT8\" senderDXCC=\"United States\" senderDXCCCode=\"K\" senderDXCCLocator=\"EM47\" senderLotwUpload=\"2026-12-08\" senderEqslAuthGuar=\"A\" sNR=\"-18\" />\n  <receptionReport receiverCallsign=\"KE4ARS\" receiverLocator=\"EL89WA\" senderCallsign=\"K9BAW\" senderLocator=\"EL98dv21\" frequency=\"50313568\" flowStartSeconds=\"1797375225\" mode=\"FT8\" senderDXCC=\"United States\" senderDXCCCode=\"K\" senderDXCCLocator=\"EM47\" senderLotwUpload=\"2026-12-12\" sNR=\"-12\" />\n  <receptionReport receiverCallsign=\"KE4ARS\" receiverLocator=\"EL89WA\" senderCallsign=\"W5AJ\" senderLocator=\"DM82VA\" frequency=\"50314408\" flowStartSeconds=\"1797375225\" mode=\"FT8\" senderDXCC=\"United States\" senderDXCCCode=\"K\" senderDXCCLocator=\"EM47\" senderLotwUpload=\"2026-12-11\" sNR=\"-8\" />\n  <receptionReport receiverCallsign=\"N7RF\" receiverLocator=\"EL09os60cm\" senderCallsign=\"WA5ZKO\" senderLocator=\"EL09pt22\" frequency=\"50313379\" flowStartSeconds=\"1797375225\" mode=\"F"
+    "10m": "<?xml version=\"1.0\"?>\n<receptionReports >\n  <lastSequenceNumber value=\"75986862142\"/>\n  <maxFlowStartSeconds value=\"1797376201\"/>\n  <receptionReport receiverCallsign=\"N5FEE\" receiverLocator=\"EM26eh64\" senderCallsign=\"KR4HNS\" senderLocator=\"FM14BE\" frequency=\"28075617\" flowStartSeconds=\"1797376197\" mode=\"FT8\" senderDXCC=\"United States\" senderDXCCCode=\"K\" senderDXCCLocator=\"EM47\" senderLotwUpload=\"2026-12-09\" sNR=\"-19\" />\n  <receptionReport receiverCallsign=\"JH6QIL\" receiverLocator=\"PM51hr46\" senderCallsign=\"JR4ABB\" senderLocator=\"PM65II\" frequency=\"28076013\" flowStartSeconds=\"1797376185\" mode=\"FT8\" senderDXCC=\"Japan\" senderDXCCCode=\"JA\" senderDXCCLocator=\"PM96\" senderLotwUpload=\"2026-12-13\" sNR=\"3\" />\n  <receptionReport receiverCallsign=\"AK6XK\" receiverLocator=\"CM87vj98\" senderCallsign=\"LU2CPO\" senderLocator=\"GF05PP\" frequency=\"28075437\" flowStartSeconds=\"1797376185\" mode=\"FT8\" senderDXCC=\"Argentina\" senderDXCCCode=\"LU\" senderDXCCLocator=\"FF87\" senderLotwUpload=\"2026-12-13\" sNR=\"-1\" />\n  <receptionReport receiverCallsign=\"NY4Q\" receiverLocator=\"EM84AM\" senderCallsign=\"K2KYU\" senderLocator=\"EM56mp18\" frequency=\"28075978\" flowStartSeconds=\"1797376185\" mode=\"FT8\" senderDXCC=\"United States\" senderDXCCCode=\"K\" senderDXCCLocator=\"EM47\" senderLotwUpload=\"2026-12-12\" sNR=\"-12\" />\n  <receptionReport receiverCallsign=\"CE8EIO\" receiverLocator=\"FD46NX\" senderCallsign=\"CT7AUT\" senderLocator=\"IM67BD\" frequency=\"28075344\" flowStartSeconds=\"1797376181\" mode=\"FT8\" senderDXCC=\"Portugal\" senderD",
+    "6m": "<?xml version=\"1.0\"?>\n<receptionReports >\n  <lastSequenceNumber value=\"75986863158\"/>\n  <maxFlowStartSeconds value=\"1797376201\"/>\n  <receptionReport receiverCallsign=\"W4AS\" receiverLocator=\"EL95to96\" senderCallsign=\"AF5CC\" senderLocator=\"EM04TO\" frequency=\"50314603\" flowStartSeconds=\"1797376199\" mode=\"FT8\" senderDXCC=\"United States\" senderDXCCCode=\"K\" senderDXCCLocator=\"EM47\" senderLotwUpload=\"2026-12-13\" senderEqslAuthGuar=\"A\" sNR=\"-18\" />\n  <receptionReport receiverCallsign=\"W5XC\" receiverLocator=\"EL29dp20rt\" senderCallsign=\"W0RH\" senderLocator=\"EM48LM\" frequency=\"50313770\" flowStartSeconds=\"1797376197\" mode=\"FT8\" senderDXCC=\"United States\" senderDXCCCode=\"K\" senderDXCCLocator=\"EM47\" senderLotwUpload=\"2026-12-13\" senderEqslAuthGuar=\"A\" sNR=\"-9\" />\n  <receptionReport receiverCallsign=\"WB4VAM\" receiverLocator=\"DM41VR\" senderCallsign=\"K4XXX\" senderLocator=\"FM07BJ\" frequency=\"50314196\" flowStartSeconds=\"1797376196\" mode=\"FT8\" senderDXCC=\"United States\" senderDXCCCode=\"K\" senderDXCCLocator=\"EM47\" senderLotwUpload=\"2026-12-12\" senderEqslAuthGuar=\"A\" sNR=\"-12\" />\n  <receptionReport receiverCallsign=\"WV9L\" receiverLocator=\"EM59im84\" senderCallsign=\"WF1B\" senderLocator=\"EL87TM\" frequency=\"50314578\" flowStartSeconds=\"1797376196\" mode=\"FT8\" senderDXCC=\"United States\" senderDXCCCode=\"K\" senderDXCCLocator=\"EM47\" senderLotwUpload=\"2026-12-12\" sNR=\"-7\" />\n  <receptionReport receiverCallsign=\"K4HB\" receiverLocator=\"EM83jd22kl\" senderCallsign=\"KC0Y\" senderLocator=\"EM17FQ\" frequency=\"5031359"
   },
   "nict_findings": {
     "status": "ok",
     "stations": {
-      "wakkanai": {
-        "storm": "Qui.",
-        "dis": "Qui.",
-        "foes_mhz": 3.2,
-        "esp_status": "ok"
-      },
       "kokubunji": {
         "storm": "Qui.",
         "dis": "Qui.",
-        "foes_mhz": 2.2,
+        "foes_mhz": 2.3,
         "esp_status": "ok"
       },
       "yamagawa": {
         "storm": "Qui.",
         "dis": "Qui.",
-        "foes_mhz": 2.6,
+        "foes_mhz": 2.8,
         "esp_status": "ok"
       },
       "oogimi": {
         "storm": "Qui.",
         "dis": "Qui.",
-        "foes_mhz": 3.4,
+        "foes_mhz": 2.8,
         "esp_status": "ok"
       }
     }
